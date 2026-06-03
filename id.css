@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+/*
+    em HTML é id    = em CSS é # (apenas um elemento)
+    em HTML é class = em CSS é . (varios elementos)
+*/
+
+
+body {
+    background-color: wheat;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+#principal {
+    color: rgb(75, 49, 1);
+    background-color: rgb(243, 161, 8);
+}
+
+h2 {
+    text-align: center;
+}
+
+#paragrafo {
+    text-align: center;
+    text-indent: 0%;
+    background-color: yellow;
+}
+
+p {
+    text-align: justify;
+    text-indent: 45px;
+}
